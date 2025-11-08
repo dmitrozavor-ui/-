@@ -1,0 +1,85 @@
+*{
+     margin: 0;
+     padding:0;
+     border-radius:border-box;
+}
+
+@font-face{
+     font-family: "Robot";
+     src:url('../fonts/Roboto-Italic-VariableFont_wdth\,wght.ttf')
+}
+
+body{
+     font-family: "Robot" ;
+}
+main{
+    width: 70%;
+     margin: auto;
+
+     padding: 20px;
+
+     border: 2px solid grey ;
+
+     display: flex;
+     flex-wrap: wrap;
+     align-items: center;
+     gap: 20px;
+
+     box-shadow: 0 0 10px 1px rgba(0,0,0,0.2);
+}
+
+h1 { 
+     width: 100%;
+     text-align: center;
+}
+
+.photo { 
+    width: 200px;
+    height: 130px;
+
+    background-size: cover;
+    background-position: 50%;
+
+    margin-bottom: 30px;
+}
+
+.photo1 {
+    background-image: url('../images/47b5334712f895dfdcad0d39ff9a27f6еан.jpg')
+}
+
+.photo2{
+     background-image: url('../images/78ае')
+}
+
+.photo3{
+     background-image: url('../images/jhgg.jfif')
+}
+
+.photo4{
+     background-image: url('../images/jojo.webp')
+}
+
+.photo5{
+     background-image: url('../images/og_og_1570729680258318285bgrfg.jpg')
+}
+
+.photo6{
+     background-image: url('../images/ачрп.jfif')
+}
+
+.photo7{
+     background-image: url('../images/нквп.webp')
+}
+
+.photo8{
+     background-image: url('../images/пеод.webp')
+}
+
+.photo9{
+     background-image: url('../images/ппенв43.webp')
+}
+
+.photo10{
+     background-image: url('../images/рнг.jpg')
+}
+
